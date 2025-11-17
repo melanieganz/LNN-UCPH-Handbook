@@ -98,3 +98,5 @@ You only have to do this once.
 In the terminal, stop the `quarto preview` process if it is running, run `quarto render` and then `quarto publish gh-pages`.
 When this is successful it should open up your book in your web browser.
 After this, the GitHub action included in `.github/` should automatically re-render and deploy your book when changes are pushed to the main branch on GitHub.
+
+# test
